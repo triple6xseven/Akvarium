@@ -1,9 +1,9 @@
 # Akvarium · Quiet Depths
 
-**The first playable prototype was 18,011 bytes (17.6 KiB).** Akvarium is still a single HTML file: a procedural 3D ocean you can swim through, with no installation, build step, or external assets.
+Swim through six dive sites, follow a whale, or collect 12 hidden coins. The [full edition](index.html) fits the ocean, controls and shaders into one 62,865-byte HTML file. Open it in a WebGL browser; there is nothing to install or build.
 
 [![Play in browser](https://img.shields.io/badge/Play%20in%20browser-087e8b?style=for-the-badge)](https://triple6xseven.github.io/Akvarium/)
-[![Download offline HTML](https://img.shields.io/badge/Download%20offline%20HTML-172a3a?style=for-the-badge)](https://github.com/triple6xseven/Akvarium/releases/latest/download/Akvarium.html)
+[![Download offline HTML](https://img.shields.io/badge/Download%20tagged%20offline%20HTML-172a3a?style=for-the-badge)](https://github.com/triple6xseven/Akvarium/releases/latest/download/Akvarium.html)
 
 ## Two ways to dive
 
@@ -25,7 +25,7 @@ A looping flythrough through the kelp canyon, with a whale passing overhead. Cli
 ## Start a dive
 
 - **Online:** click **Play in browser**. The ocean opens immediately. Move with **WASD**, look with the mouse, or press **V** to watch the flythrough.
-- **Offline:** download **Akvarium.html** and double-click it. If it opens in an editor, right-click the file and choose **Open with**, then pick your browser.
+- **Offline:** download the [tagged v1.0.0 HTML](https://github.com/triple6xseven/Akvarium/releases/download/v1.0.0/Akvarium.html) (61,680 bytes), or save the [current source](https://raw.githubusercontent.com/triple6xseven/Akvarium/main/index.html) as an HTML file (62,865 bytes at this revision). Double-click the saved file. If it opens in an editor, right-click the file and choose **Open with**, then pick your browser.
 - **Touchscreens:** drag over the water to look and hold the on-screen swim buttons to move.
 - Use a browser with WebGL and hardware acceleration enabled. If you see a blank scene or a WebGL error, try a current desktop Edge, Chrome, or Firefox with hardware acceleration on.
 
